@@ -61,8 +61,8 @@ if ($_POST) {
 	$mail->isSMTP();
 	$mail->Host = "smtp.gmail.com";
 	$mail->SMTPAuth = true;
-    $mail->Username = "precise3dmdre@gmail.com";                 
-	$mail->Password = "nctdxqoxvqhflyaj";    
+    $mail->Username = "noreplytndev@gmail.com";                 
+	$mail->Password = "dtypdbnuzdoozesr";    
 	$mail->SMTPSecure = "ssl";
 	$mail->Port = 465;
 	$mail->From = $from;

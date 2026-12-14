@@ -128,8 +128,8 @@ if ($_POST) {
     $mail->isSMTP();
     $mail->Host       = "smtp.gmail.com";
     $mail->SMTPAuth   = true;
-    $mail->Username   = "precise3dmdre@gmail.com";   // <-- your Gmail
-    $mail->Password   = "nctdxqoxvqhflyaj";    // <-- use Gmail App Password
+    $mail->Username   = "noreplytndev@gmail.com";   // <-- your Gmail
+    $mail->Password   = "dtypdbnuzdoozesr";    // <-- use Gmail App Password
     $mail->SMTPSecure = "ssl";
     $mail->Port       = 465;
 
