@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <title>Global Scan-to-BIM Services | WildplantTS</title>
-  
+
   <!-- Responsive -->
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
-  
+
   <!-- Stylesheets -->
   <link href="css/bootstrap.css" rel="stylesheet" />
   <link href="css/style.css" rel="stylesheet" />
   <link rel="stylesheet" href="css/style1.css" />
   <link rel="icon" href="images/favicon.png" type="image/x-icon" />
-  
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
+
   <link href="css/responsive.css" rel="stylesheet" />
   <!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
   <!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
-  
+
   <!-- Page Specific CSS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +32,7 @@
 </head>
 <body>
 
-  <div class="page-wrapper">  
+  <div class="page-wrapper">
     <!-- Preloader -->
     <div class="preloader"></div>
 
@@ -45,31 +45,31 @@
 
     <!-- Main Content Area (Expands to push footer to the bottom) -->
     <main class="page-main-content">
-      
+
       <!-- GSB Hero Section -->
       <section class="gsb-hero-section">
         <div class="gsb-auto-container">
           <div class="row clearfix align-items-center gsb-hero-row">
-            
+
             <!-- Left Content -->
             <div class="col-lg-6 col-md-12 col-sm-12 gsb-hero-left">
               <h4 class="gsb-hero-subtitle">Scan to BIM Services</h4>
               <h1 class="gsb-hero-title">Global Scan To BIM<br>Services | Convert<br>Point Clouds Into<br><span class="gsb-highlight">Intelligent BIM Models</span></h1>
               <p class="gsb-hero-desc">Accurate Reality Capture. Intelligent BIM Models.<br>Delivered Worldwide.</p>
-              
+
               <div class="gsb-hero-buttons">
                 <a href="get-a-quote-3d-scanning.html" class="theme-btn gsb-btn-solid">Get Quote</a>
                 <a href="talk-to-experts.html" class="theme-btn gsb-btn-outline">Talk to our BIM Experts</a>
               </div>
             </div>
-            
+
             <!-- Right Content -->
             <div class="col-lg-6 col-md-12 col-sm-12 gsb-hero-right">
               <div class="gsb-hero-img-box">
                 <img src="images/global-scan-to-bim-services/gstbim-s-hero-right-bg-img.png" alt="Point Cloud Building" class="gsb-hero-main-img">
               </div>
             </div>
-            
+
           </div>
         </div>
       </section>
@@ -78,11 +78,11 @@
       <section class="gsb-wis-section">
         <div class="gsb-auto-container">
           <div class="row align-items-stretch gsb-wis-row">
-            
+
             <!-- Left Column -->
             <div class="col-lg-7 col-md-12 col-sm-12 gsb-wis-left">
               <h2 class="gsb-wis-title">What is Scan to BIM?</h2>
-              
+
               <div class="gsb-wis-list">
                 <div class="gsb-wis-list-item">
                   <div class="gsb-wis-icon"><img src="images/global-scan-to-bim-services/wistbim-left-img1.png" alt="Scan to BIM process"></div>
@@ -157,13 +157,13 @@
                 <!-- Under Image (After) -->
                 <img src="images/global-scan-to-bim-services/wistbim-right-card-img2.png" alt="After BIM" class="gsb-ba-after">
                 <div class="gsb-badge-after">After</div>
-                
+
                 <!-- Overlay Image (Before) -->
                 <div class="gsb-ba-before-wrap">
                   <img src="images/global-scan-to-bim-services/wistbim-right-card-img1.png" alt="Before Point Cloud" class="gsb-ba-before">
                   <div class="gsb-badge-before">Before</div>
                 </div>
-                
+
                 <!-- Slider Handle -->
                 <div class="gsb-ba-handle">
                   <div class="gsb-ba-handle-line"></div>
@@ -171,11 +171,11 @@
                 </div>
               </div>
             </div>
-            
+
           </div>
         </div>
       </section>
-      
+
       <!-- Script for BA Slider -->
       <script>
         document.addEventListener("DOMContentLoaded", function() {
@@ -183,17 +183,17 @@
           const wrapper = document.querySelector('.gsb-ba-before-wrap');
           const handle = document.querySelector('.gsb-ba-handle');
           const innerImg = document.querySelector('.gsb-ba-before');
-          
+
           if(slider && wrapper && handle && innerImg) {
             let isDown = false;
-            
+
             const syncImgWidth = () => {
               innerImg.style.width = slider.getBoundingClientRect().width + 'px';
             };
             window.addEventListener('resize', syncImgWidth);
             syncImgWidth();
             setTimeout(syncImgWidth, 200);
-            
+
             handle.addEventListener('mousedown', (e) => {
               isDown = true;
               slider.style.cursor = 'ew-resize';
@@ -211,7 +211,7 @@
               wrapper.style.width = percent + '%';
               handle.style.left = percent + '%';
             });
-            
+
             handle.addEventListener('touchstart', (e) => { isDown = true; });
             window.addEventListener('touchend', () => { isDown = false; });
             window.addEventListener('touchmove', (e) => {
@@ -227,19 +227,19 @@
         });
       </script>
       <!-- What is Scan to BIM Section ends here -->
-      
+
       <!-- Global Scan to BIM Services Section -->
       <section class="gsb-data-section">
         <div class="gsb-auto-container">
           <div class="gsb-data-box">
             <div class="row align-items-center">
-              
+
               <!-- Left Content (Checklists) -->
               <div class="col-lg-8 col-md-12 col-sm-12 gsb-data-left">
                 <h2>Global Scan to BIM Services</h2>
                 <p class="gsb-data-sub1">Our BIM specialists transform these point clouds into intelligent digital models containing:</p>
                 <p class="gsb-data-sub2">We accept scan data captured using</p>
-                
+
                 <div class="row gsb-data-lists">
                   <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
                     <ul class="gsb-data-ul">
@@ -250,7 +250,7 @@
                       <li><i class="fa fa-check-circle"></i>Matterport</li>
                     </ul>
                   </div>
-                  
+
                   <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
                     <ul class="gsb-data-ul">
                       <li><i class="fa fa-check-circle"></i>Leica Cyclone</li>
@@ -260,7 +260,7 @@
                       <li><i class="fa fa-check-circle"></i>NavVis</li>
                     </ul>
                   </div>
-                  
+
                   <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
                     <ul class="gsb-data-ul">
                       <li><i class="fa fa-check-circle"></i>GeoSLAM</li>
@@ -272,29 +272,29 @@
                   </div>
                 </div>
               </div>
-              
+
               <!-- Right Image -->
               <div class="col-lg-4 col-md-12 col-sm-12 gsb-data-right text-center">
                 <img src="images/global-scan-to-bim-services/gstbims-right-img.png" alt="Cloud Data Transfer" class="gsb-data-img">
               </div>
-              
+
             </div>
           </div>
 
       </div>
       </section>
       <!-- Global Scan to BIM Services Section ends here -->
-      
+
       <!-- Worldwide Delivery Workflow Section -->
       <section class="gsb-workflow-section">
         <div class="gsb-auto-container">
-          
+
           <!-- Header Banner -->
           <div class="gsb-wf-header-banner" style="background-image: url('images/global-scan-to-bim-services/wf-right-bg-img.png');">
             <div class="gsb-wf-header-content">
               <h2 class="gsb-wf-title">WORLDWIDE DELIVERY<br><span>WORKFLOW</span></h2>
               <p class="gsb-wf-desc">From Reality Capture to BIM Delivery<br>Anywhere in the World, Delivered with Precision</p>
-              
+
               <div class="gsb-wf-badges">
                 <div class="gsb-wf-badge"><img src="images/global-scan-to-bim-services/wf-icon1.png" alt="Global Coverage"><span>Global<br>Coverage</span></div>
                 <div class="gsb-wf-badge"><img src="images/global-scan-to-bim-services/wf-icon2.png" alt="Secure Workflows"><span>Secure<br>Workflows</span></div>
@@ -303,10 +303,10 @@
               </div>
             </div>
           </div>
-          
+
           <!-- Timeline Area -->
           <div class="gsb-wf-timeline">
-            
+
             <!-- Step 1 -->
             <div class="gsb-wf-item">
               <div class="gsb-wf-content left">
@@ -323,7 +323,7 @@
                 <div class="gsb-wf-icon-box"><img src="images/global-scan-to-bim-services/workflow-timeline-icon1.png" alt="Icon 1"></div>
               </div>
             </div>
-            
+
             <!-- Step 2 -->
             <div class="gsb-wf-item even">
               <div class="gsb-wf-content left icon-side">
@@ -340,14 +340,14 @@
                 </div>
               </div>
             </div>
-            
+
             <!-- Step 3 -->
             <div class="gsb-wf-item">
               <div class="gsb-wf-content left">
                 <div class="gsb-wf-card">
                   <div class="gsb-wf-card-img"><img src="images/global-scan-to-bim-services/workflow-timeline-img3.png" alt="Step 3"></div>
                   <div class="gsb-wf-card-text">
-                    <h4>We Project Review</h4>
+                    <h4>Project Review</h4>
                     <p>Our experts analyse project requirements, data quality, and deliverables.</p>
                   </div>
                 </div>
@@ -357,7 +357,7 @@
                 <div class="gsb-wf-icon-box"><img src="images/global-scan-to-bim-services/workflow-timeline-icon3.png" alt="Icon 3"></div>
               </div>
             </div>
-            
+
             <!-- Step 4 -->
             <div class="gsb-wf-item even">
               <div class="gsb-wf-content left icon-side">
@@ -374,7 +374,7 @@
                 </div>
               </div>
             </div>
-            
+
             <!-- Step 5 -->
             <div class="gsb-wf-item">
               <div class="gsb-wf-content left">
@@ -391,7 +391,7 @@
                 <div class="gsb-wf-icon-box"><img src="images/global-scan-to-bim-services/workflow-timeline-icon5.png" alt="Icon 5"></div>
               </div>
             </div>
-            
+
             <!-- Step 6 -->
             <div class="gsb-wf-item even">
               <div class="gsb-wf-content left icon-side">
@@ -408,7 +408,7 @@
                 </div>
               </div>
             </div>
-            
+
             <!-- Step 7 -->
             <div class="gsb-wf-item">
               <div class="gsb-wf-content left">
@@ -425,7 +425,7 @@
                 <div class="gsb-wf-icon-box"><img src="images/global-scan-to-bim-services/workflow-timeline-icon7.png" alt="Icon 7"></div>
               </div>
             </div>
-            
+
             <!-- Step 8 -->
             <div class="gsb-wf-item even">
               <div class="gsb-wf-content left icon-side">
@@ -442,12 +442,12 @@
                 </div>
               </div>
             </div>
-            
+
           </div>
         </div>
       </section>
     <!-- Worldwide Delivery Workflow Section ends here -->
-      
+
 
       <!-- Applications Section -->
       <section class="gsb-applications-section">
@@ -455,55 +455,55 @@
           <div class="gsb-app-header">
             <h2>Applications</h2>
           </div>
-          
+
           <div class="gsb-app-grid">
             <div class="gsb-app-card">
               <div class="gsb-app-img"><img src="images/global-scan-to-bim-services/application-img1.png" alt="Commercial Buildings"></div>
               <h4>Commercial<br>Buildings</h4>
             </div>
-            
+
             <div class="gsb-app-card">
               <div class="gsb-app-img"><img src="images/global-scan-to-bim-services/application-img2.png" alt="Industrial Facilities"></div>
               <h4>Industrial<br>Facilities</h4>
             </div>
-            
+
             <div class="gsb-app-card">
               <div class="gsb-app-img"><img src="images/global-scan-to-bim-services/application-img3.png" alt="Healthcare"></div>
               <h4>Healthcare</h4>
             </div>
-            
+
             <div class="gsb-app-card">
               <div class="gsb-app-img"><img src="images/global-scan-to-bim-services/application-img4.png" alt="Educational Campuses"></div>
               <h4>Educational<br>Campuses</h4>
             </div>
-            
+
             <div class="gsb-app-card">
               <div class="gsb-app-img"><img src="images/global-scan-to-bim-services/application-img5.png" alt="Infrastructure"></div>
               <h4>Infrastructure</h4>
             </div>
-            
+
             <div class="gsb-app-card">
               <div class="gsb-app-img"><img src="images/global-scan-to-bim-services/application-img6.png" alt="Heritage Buildings"></div>
               <h4>Heritage<br>Buildings</h4>
             </div>
-            
+
             <div class="gsb-app-card">
               <div class="gsb-app-img"><img src="images/global-scan-to-bim-services/application-img7.png" alt="Residential Projects"></div>
               <h4>Residential<br>Projects</h4>
             </div>
           </div>
-          
+
         </div>
       </section>
       <!-- Applications Section ends here -->
-      
+
       <!-- Industries We Serve Section -->
       <section class="gsb-industries-section">
         <div class="gsb-auto-container">
           <div class="gsb-ind-header">
             <h2>Industries We Serve</h2>
           </div>
-          
+
           <div class="gsb-ind-grid">
             <!-- Row 1 -->
             <div class="gsb-ind-card">
@@ -542,7 +542,7 @@
               <div class="gsb-ind-icon"><img src="images/global-scan-to-bim-services/inws-img9.png" alt="Conveyor Gallery"></div>
               <h4>Conveyor<br>Gallery</h4>
             </div>
-            
+
             <!-- Row 2 -->
             <div class="gsb-ind-card">
               <div class="gsb-ind-icon"><img src="images/global-scan-to-bim-services/inws-img10.png" alt="Utilities"></div>
@@ -581,11 +581,11 @@
               <h4>Hospitality</h4>
             </div>
           </div>
-          
+
         </div>
       </section>
       <!-- Industries We Serve Section ends here -->
-      
+
       <!-- BIM Deliverables Section -->
       <section class="gsb-deliverables-section">
         <div class="gsb-auto-container">
@@ -594,9 +594,9 @@
               <h2>BIM Deliverables</h2>
               <p>Our Scan to BIM service can produce multiple BIM outputs depending on your project requirements.</p>
             </div>
-            
+
             <div class="gsb-del-grid">
-              
+
               <!-- Card 1 -->
               <div class="gsb-del-card">
                 <div class="gsb-del-icon"><img src="images/global-scan-to-bim-services/bimd-img1.png" alt="Revit Models"></div>
@@ -612,7 +612,7 @@
                   </ul>
                 </div>
               </div>
-              
+
               <!-- Card 2 -->
               <div class="gsb-del-card">
                 <div class="gsb-del-icon"><img src="images/global-scan-to-bim-services/bimd-img2.png" alt="IFC Models"></div>
@@ -627,7 +627,7 @@
                   </ul>
                 </div>
               </div>
-              
+
               <!-- Card 3 -->
               <div class="gsb-del-card">
                 <div class="gsb-del-icon"><img src="images/global-scan-to-bim-services/bimd-img3.png" alt="LOD Models"></div>
@@ -645,7 +645,7 @@
                   </ul>
                 </div>
               </div>
-              
+
               <!-- Card 4 -->
               <div class="gsb-del-card">
                 <div class="gsb-del-icon"><img src="images/global-scan-to-bim-services/bimd-img4.png" alt="As-Built BIM"></div>
@@ -661,7 +661,7 @@
                   </ul>
                 </div>
               </div>
-              
+
               <!-- Card 5 -->
               <div class="gsb-del-card">
                 <div class="gsb-del-icon"><img src="images/global-scan-to-bim-services/bimd-img5.png" alt="Facility Models"></div>
@@ -677,13 +677,13 @@
                   </ul>
                 </div>
               </div>
-              
+
             </div>
           </div>
         </div>
       </section>
       <!-- BIM Deliverables Section ends here -->
-      
+
       <!-- Additional Deliverables Section -->
       <section class="gsb-additional-deliverables">
         <div class="gsb-auto-container">
@@ -691,9 +691,9 @@
             <h2>Additional Deliverables</h2>
             <p>Depending on project scope, we also provide</p>
           </div>
-          
+
           <div class="gsb-add-grid">
-            
+
             <!-- Column 1: CAD Outputs -->
             <div class="gsb-add-col">
               <div class="gsb-add-col-head">
@@ -727,7 +727,7 @@
                 </div>
               </div>
             </div>
-            
+
             <!-- Column 2: Point Cloud Services -->
             <div class="gsb-add-col">
               <div class="gsb-add-col-head">
@@ -761,7 +761,7 @@
                 </div>
               </div>
             </div>
-            
+
             <!-- Column 3: Digital Twin Outputs -->
             <div class="gsb-add-col">
               <div class="gsb-add-col-head">
@@ -791,25 +791,25 @@
                 </div>
               </div>
             </div>
-            
+
           </div>
         </div>
       </section>
       <!-- Additional Deliverables Section ends here -->
-      
+
       <!-- Supported Point Cloud Formats Section -->
       <section class="gsb-supported-formats-section">
         <div class="gsb-auto-container">
           <div class="gsb-formats-container">
             <div class="row clearfix align-items-center">
-              
+
               <!-- Content Column -->
               <div class="content-column col-lg-7 col-md-12 col-sm-12">
                 <div class="gsb-formats-content">
                   <h2>Supported Point Cloud Formats</h2>
                   <div class="gsb-formats-divider"></div>
                   <p>We work with almost every industry-standard point cloud and 3D model format, ensuring seamless compatibility across laser scanning, BIM, CAD, Digital Twin, and engineering workflows.</p>
-                  
+
                   <div class="gsb-formats-data-wrap">
                     <div class="gsb-formats-list">
                       <ul class="gsb-check-list two-col formats-check">
@@ -825,7 +825,7 @@
                         <li>FBX</li>
                       </ul>
                     </div>
-                    
+
                     <div class="gsb-formats-pills">
                       <span class="gsb-pill">Industry Standard</span>
                       <span class="gsb-pill">Cross-Platform Compatible</span>
@@ -834,33 +834,33 @@
                   </div>
                 </div>
               </div>
-              
+
               <!-- Image Column -->
               <div class="image-column col-lg-5 col-md-12 col-sm-12">
                 <div class="gsb-formats-image">
                   <img src="images/global-scan-to-bim-services/spcf-right-img.png" alt="Supported Point Cloud Formats">
                 </div>
               </div>
-              
+
             </div>
           </div>
         </div>
       </section>
       <!-- Supported Point Cloud Formats Section ends here -->
-      
+
       <!-- BIM Software Section -->
       <section class="gsb-software-section">
         <div class="gsb-auto-container">
           <div class="gsb-software-container">
             <div class="row clearfix align-items-center">
-              
+
               <!-- Content Column -->
               <div class="content-column col-lg-5 col-md-12 col-sm-12">
                 <div class="gsb-software-content">
                   <h2>BIM Software We Use<br>to Create BIM Models</h2>
                   <div class="gsb-software-divider"></div>
                   <p>Our team delivers highly accurate BIM models compatible with the world's leading BIM platforms, ensuring seamless collaboration across design, construction, facility management, and digital twin workflows.</p>
-                  
+
                   <div class="gsb-software-badges">
                     <div class="gsb-badge-card">
                       <img src="images/global-scan-to-bim-services/bmi-software-left-img1.png" alt="Industry Standard">
@@ -877,7 +877,7 @@
                   </div>
                 </div>
               </div>
-              
+
               <!-- Image / Flowchart Column -->
               <div class="grid-column col-lg-7 col-md-12 col-sm-12">
                 <div class="gsb-software-wrapper">
@@ -913,7 +913,7 @@
                         <circle cx="130" cy="415" r="4"/><circle cx="235" cy="415" r="4"/><circle cx="365" cy="415" r="4"/><circle cx="470" cy="415" r="4"/>
                       </g>
                     </svg>
-                    
+
                     <div class="gsb-tree-card node-1"><img src="images/global-scan-to-bim-services/bmi-software-right-img1.png" alt="Autodesk Revit"><span>Autodesk Revit</span></div>
                     <div class="gsb-tree-card node-2"><img src="images/global-scan-to-bim-services/bmi-software-right-img2.png" alt="Autodesk Construction Cloud"><span>Autodesk<br>Construction Cloud</span></div>
                     <div class="gsb-tree-card node-3"><img src="images/global-scan-to-bim-services/bmi-software-right-img3.png" alt="Navisworks"><span>Navisworks</span></div>
@@ -925,13 +925,13 @@
                   </div>
                 </div>
               </div>
-              
+
             </div>
           </div>
         </div>
       </section>
       <!-- BIM Software Section ends here -->
-      
+
       <!-- Quality Assurance Section -->
       <section class="gsb-qa-section">
         <div class="gsb-auto-container">
@@ -939,7 +939,7 @@
             <h2>Quality Assurance</h2>
             <div class="text">Every project undergoes a structured QA process.</div>
           </div>
-          
+
           <div class="gsb-qa-grid">
             <div class="gsb-qa-card">
               <div class="qa-image"><img src="images/global-scan-to-bim-services/qa-img1.png" alt="Model Accuracy"></div>
@@ -974,7 +974,7 @@
               <h2>Benefits of Scan to BIM</h2>
             </div>
             <div class="gsb-benefits-grid">
-              
+
               <div class="gsb-benefit-card">
                 <div class="icon-box"><img src="images/global-scan-to-bim-services/bostbim-card1-img.png" alt="Reduce Design Errors"></div>
                 <h4>Reduce Design Errors</h4>
@@ -1023,32 +1023,32 @@
           <div class="gsb-outs-title text-center">
             <h2>Why Outsource Scan to BIM to WildPlantTS?</h2>
           </div>
-          
+
           <div class="gsb-outs-grid">
             <div class="gsb-outs-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-out-source-img1.png" alt="Dedicated BIM Engineers"></div>
               <h4>Dedicated BIM Engineers</h4>
               <p>Experienced professionals specializing in Scan to BIM workflows.</p>
             </div>
-            
+
             <div class="gsb-outs-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-out-source-img2.png" alt="Fast Turnaround"></div>
               <h4>Fast Turnaround</h4>
               <p>Efficient production workflows for projects of all sizes.</p>
             </div>
-            
+
             <div class="gsb-outs-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-out-source-img3.png" alt="Scalable Capacity"></div>
               <h4>Scalable Capacity</h4>
               <p>Whether you need one building or hundreds of facilities, we can scale to meet your requirements.</p>
             </div>
-            
+
             <div class="gsb-outs-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-out-source-img4.png" alt="Confidential & Secure"></div>
               <h4>Confidential & Secure</h4>
               <p>Your project data is handled under strict confidentiality, with NDAs available on request and secure file transfer for sensitive information.</p>
             </div>
-            
+
             <div class="gsb-outs-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-out-source-img5.png" alt="Long-Term Engineering Partner"></div>
               <h4>Long-Term Engineering Partner</h4>
@@ -1065,26 +1065,26 @@
           <div class="gsb-why-choose-title text-center">
             <h2>Why Choose <span class="theme-color">WildPlantTS?</span></h2>
           </div>
-          
+
           <div class="gsb-why-choose-grid">
             <div class="gsb-wc-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-choose-img1.png" alt="Global Engineering Delivery"></div>
               <h4>Global Engineering Delivery</h4>
               <p>We provide remote Scan to BIM services worldwide without geographical limitations.</p>
             </div>
-            
+
             <div class="gsb-wc-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-choose-img2.png" alt="Reality Capture Independent"></div>
               <h4>Reality Capture Independent</h4>
               <p>Already have scan data? Perfect, you don't need us to perform the scanning</p>
             </div>
-            
+
             <div class="gsb-wc-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-choose-img3.png" alt="Engineering-Focused BIM"></div>
               <h4>Engineering-Focused BIM</h4>
               <p>We don't simply draw buildings. We create BIM models suitable for multiple engineering applications</p>
             </div>
-            
+
             <div class="gsb-wc-card">
               <div class="icon-box"><img src="images/global-scan-to-bim-services/why-choose-img4.png" alt="Cost-Effective Global Outsourcing"></div>
               <h4>Cost-Effective Global Outsourcing</h4>
@@ -1104,7 +1104,7 @@
 
           <div class="row">
             <div class="col-lg-10 col-md-12 col-sm-12 mx-auto" style="float: none; margin: 0 auto;">
-              
+
               <div class="gsb-faq-item active">
                 <div class="gsb-faq-title">
                   <h5>What is Oil & Gas Plant 3D Scanning?</h5>
@@ -1204,7 +1204,7 @@
                   <p>Yes, we produce highly detailed 3D representations and intelligent BIM families for industrial equipment.</p>
                 </div>
               </div>
-              
+
             </div>
           </div>
 
@@ -1257,10 +1257,10 @@
 
       /* Key Features Vertical Carousel Logic */
       if ($('.gsb-kf-timeline').length) {
-        
+
         var $timeline = $('.gsb-kf-timeline');
         var isClickScrolling = false;
-        
+
         /* Dynamic Scroll Active State Tracker */
         $timeline.on('scroll', function() {
           if (isClickScrolling) return;
@@ -1268,23 +1268,23 @@
           var containerTop = $(this).scrollTop();
           var scrollHeight = $(this)[0].scrollHeight;
           var clientHeight = $(this).innerHeight();
-          
+
           var scrollPercent = 0;
           if (scrollHeight > clientHeight) {
             scrollPercent = containerTop / (scrollHeight - clientHeight);
           }
-          
+
           var focalPoint = scrollPercent * (clientHeight - 130);
           var absoluteFocalPoint = containerTop + focalPoint;
-          
+
           var closestItem = null;
           var minDistance = 999999;
-          
+
           $('.gsb-kf-tl-item').each(function() {
             var rect = this.getBoundingClientRect();
             var parentRect = $timeline[0].getBoundingClientRect();
             var absoluteItemTop = rect.top - parentRect.top + containerTop;
-            
+
             var distance = Math.abs(absoluteItemTop - absoluteFocalPoint);
             if (distance < minDistance) {
               minDistance = distance;
@@ -1295,7 +1295,7 @@
           if (closestItem && !closestItem.hasClass('active')) {
             $('.gsb-kf-tl-item').removeClass('active');
             $('.gsb-kf-tl-dot').addClass('inactive');
-            
+
             closestItem.addClass('active');
             closestItem.find('.gsb-kf-tl-dot').removeClass('inactive');
           }
@@ -1308,16 +1308,16 @@
           var $next = $active.next('.gsb-kf-tl-item');
           if ($next.length) {
             isClickScrolling = true;
-            
+
             $('.gsb-kf-tl-item').removeClass('active');
             $('.gsb-kf-tl-dot').addClass('inactive');
             $next.addClass('active');
             $next.find('.gsb-kf-tl-dot').removeClass('inactive');
-            
+
             var rect = $next[0].getBoundingClientRect();
             var parentRect = $timeline[0].getBoundingClientRect();
             var absoluteTop = rect.top - parentRect.top + $timeline.scrollTop();
-            
+
             var clientHeight = $timeline.innerHeight();
             var scrollHeight = $timeline[0].scrollHeight;
             var targetScrollTop = absoluteTop - 50;
@@ -1326,29 +1326,29 @@
               var F = clientHeight - 130;
               targetScrollTop = absoluteTop / (1 + (F / M));
             }
-            
+
             $timeline.animate({ scrollTop: targetScrollTop }, 300, function() {
               isClickScrolling = false;
             });
           }
         });
-        
+
         $('#kf-arrow-up').click(function(){
           if (isClickScrolling) return;
           var $active = $('.gsb-kf-tl-item.active');
           var $prev = $active.prev('.gsb-kf-tl-item');
           if ($prev.length) {
             isClickScrolling = true;
-            
+
             $('.gsb-kf-tl-item').removeClass('active');
             $('.gsb-kf-tl-dot').addClass('inactive');
             $prev.addClass('active');
             $prev.find('.gsb-kf-tl-dot').removeClass('inactive');
-            
+
             var rect = $prev[0].getBoundingClientRect();
             var parentRect = $timeline[0].getBoundingClientRect();
             var absoluteTop = rect.top - parentRect.top + $timeline.scrollTop();
-            
+
             var clientHeight = $timeline.innerHeight();
             var scrollHeight = $timeline[0].scrollHeight;
             var targetScrollTop = absoluteTop - 50;
@@ -1357,26 +1357,26 @@
               var F = clientHeight - 130;
               targetScrollTop = absoluteTop / (1 + (F / M));
             }
-            
+
             $timeline.animate({ scrollTop: targetScrollTop }, 300, function() {
               isClickScrolling = false;
             });
           }
         });
-        
+
         $('.gsb-kf-tl-item').click(function(){
           if (isClickScrolling) return;
           isClickScrolling = true;
-          
+
           $('.gsb-kf-tl-item').removeClass('active');
           $('.gsb-kf-tl-dot').addClass('inactive');
           $(this).addClass('active');
           $(this).find('.gsb-kf-tl-dot').removeClass('inactive');
-          
+
           var rect = this.getBoundingClientRect();
           var parentRect = $timeline[0].getBoundingClientRect();
           var absoluteTop = rect.top - parentRect.top + $timeline.scrollTop();
-          
+
           var clientHeight = $timeline.innerHeight();
           var scrollHeight = $timeline[0].scrollHeight;
           var targetScrollTop = absoluteTop - 50;
@@ -1385,7 +1385,7 @@
             var F = clientHeight - 130;
             targetScrollTop = absoluteTop / (1 + (F / M));
           }
-          
+
           $timeline.animate({ scrollTop: targetScrollTop }, 300, function() {
             isClickScrolling = false;
           });
@@ -1394,10 +1394,10 @@
 
       /* Applications & Use Cases Vertical Carousel Logic */
       if ($('.gsb-auc-timeline').length) {
-        
+
         var $aucTimeline = $('.gsb-auc-timeline');
         var aucIsClickScrolling = false;
-        
+
         /* Dynamic Scroll Active State Tracker */
         $aucTimeline.on('scroll', function() {
           if (aucIsClickScrolling) return;
@@ -1405,23 +1405,23 @@
           var containerTop = $(this).scrollTop();
           var scrollHeight = $(this)[0].scrollHeight;
           var clientHeight = $(this).innerHeight();
-          
+
           var scrollPercent = 0;
           if (scrollHeight > clientHeight) {
             scrollPercent = containerTop / (scrollHeight - clientHeight);
           }
-          
+
           var focalPoint = scrollPercent * (clientHeight - 130);
           var absoluteFocalPoint = containerTop + focalPoint;
-          
+
           var closestItem = null;
           var minDistance = 999999;
-          
+
           $('.gsb-auc-tl-item').each(function() {
             var rect = this.getBoundingClientRect();
             var parentRect = $aucTimeline[0].getBoundingClientRect();
             var absoluteItemTop = rect.top - parentRect.top + containerTop;
-            
+
             var distance = Math.abs(absoluteItemTop - absoluteFocalPoint);
             if (distance < minDistance) {
               minDistance = distance;
@@ -1432,7 +1432,7 @@
           if (closestItem && !closestItem.hasClass('active')) {
             $('.gsb-auc-tl-item').removeClass('active');
             $('.gsb-auc-tl-dot').addClass('inactive');
-            
+
             closestItem.addClass('active');
             closestItem.find('.gsb-auc-tl-dot').removeClass('inactive');
           }
@@ -1445,16 +1445,16 @@
           var $next = $active.next('.gsb-auc-tl-item');
           if ($next.length) {
             aucIsClickScrolling = true;
-            
+
             $('.gsb-auc-tl-item').removeClass('active');
             $('.gsb-auc-tl-dot').addClass('inactive');
             $next.addClass('active');
             $next.find('.gsb-auc-tl-dot').removeClass('inactive');
-            
+
             var rect = $next[0].getBoundingClientRect();
             var parentRect = $aucTimeline[0].getBoundingClientRect();
             var absoluteTop = rect.top - parentRect.top + $aucTimeline.scrollTop();
-            
+
             var clientHeight = $aucTimeline.innerHeight();
             var scrollHeight = $aucTimeline[0].scrollHeight;
             var targetScrollTop = absoluteTop - 50;
@@ -1463,29 +1463,29 @@
               var F = clientHeight - 130;
               targetScrollTop = absoluteTop / (1 + (F / M));
             }
-            
+
             $aucTimeline.animate({ scrollTop: targetScrollTop }, 300, function() {
               aucIsClickScrolling = false;
             });
           }
         });
-        
+
         $('#auc-arrow-up').click(function(){
           if (aucIsClickScrolling) return;
           var $active = $('.gsb-auc-tl-item.active');
           var $prev = $active.prev('.gsb-auc-tl-item');
           if ($prev.length) {
             aucIsClickScrolling = true;
-            
+
             $('.gsb-auc-tl-item').removeClass('active');
             $('.gsb-auc-tl-dot').addClass('inactive');
             $prev.addClass('active');
             $prev.find('.gsb-auc-tl-dot').removeClass('inactive');
-            
+
             var rect = $prev[0].getBoundingClientRect();
             var parentRect = $aucTimeline[0].getBoundingClientRect();
             var absoluteTop = rect.top - parentRect.top + $aucTimeline.scrollTop();
-            
+
             var clientHeight = $aucTimeline.innerHeight();
             var scrollHeight = $aucTimeline[0].scrollHeight;
             var targetScrollTop = absoluteTop - 50;
@@ -1494,26 +1494,26 @@
               var F = clientHeight - 130;
               targetScrollTop = absoluteTop / (1 + (F / M));
             }
-            
+
             $aucTimeline.animate({ scrollTop: targetScrollTop }, 300, function() {
               aucIsClickScrolling = false;
             });
           }
         });
-        
+
         $('.gsb-auc-tl-item').click(function(){
           if (aucIsClickScrolling) return;
           aucIsClickScrolling = true;
-          
+
           $('.gsb-auc-tl-item').removeClass('active');
           $('.gsb-auc-tl-dot').addClass('inactive');
           $(this).addClass('active');
           $(this).find('.gsb-auc-tl-dot').removeClass('inactive');
-          
+
           var rect = this.getBoundingClientRect();
           var parentRect = $aucTimeline[0].getBoundingClientRect();
           var absoluteTop = rect.top - parentRect.top + $aucTimeline.scrollTop();
-          
+
           var clientHeight = $aucTimeline.innerHeight();
           var scrollHeight = $aucTimeline[0].scrollHeight;
           var targetScrollTop = absoluteTop - 50;
@@ -1522,13 +1522,13 @@
             var F = clientHeight - 130;
             targetScrollTop = absoluteTop / (1 + (F / M));
           }
-          
+
           $aucTimeline.animate({ scrollTop: targetScrollTop }, 300, function() {
             aucIsClickScrolling = false;
           });
         });
       }
-        
+
       // FAQ Accordion Logic
       $('.gsb-faq-title').click(function() {
         var $item = $(this).closest('.gsb-faq-item');
@@ -1544,7 +1544,7 @@
           $('.gsb-faq-item').removeClass('active');
           $('.gsb-faq-content').slideUp(300);
           $('.gsb-faq-icon').removeClass('fa-angle-up').addClass('fa-angle-down');
-          
+
           // Open this
           $item.addClass('active');
           $content.slideDown(300);
