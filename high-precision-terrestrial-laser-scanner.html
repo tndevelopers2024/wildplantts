@@ -106,119 +106,33 @@
             </div>
           </div>
           
-          <!-- Carousel -->
-          <div class="hptls-action-carousel owl-carousel owl-theme">
-            <!-- Card 1 -->
-            <div class="hptls-action-item">
+          <!-- Videos Grid -->
+          <div class="hptls-action-grid">
+            <!-- Video 1 -->
+            <a class="hptls-action-item" href="https://youtu.be/A0HanBKWeCc" target="_blank" rel="noopener noreferrer">
               <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img1.png" alt="EPiC T150 - Overview">
+                <img src="https://i.ytimg.com/vi/A0HanBKWeCc/maxresdefault.jpg" alt="T150 Terrestrial Laser Scanner | Indoor Reality Capture &amp; True Color Point Cloud Visualization">
                 <div class="hptls-action-play">
                   <i class="fa fa-play"></i>
                 </div>
               </div>
               <div class="hptls-action-content">
-                <h4>EPiC T150 - Overview</h4>
-                <p>Introduction & key highlights</p>
+                <h4>T150 Terrestrial Laser Scanner | Indoor Reality Capture &amp; True Color Point Cloud Visualization</h4>
               </div>
-            </div>
-            
-            <!-- Card 2 -->
-            <div class="hptls-action-item">
+            </a>
+
+            <!-- Video 2 -->
+            <a class="hptls-action-item" href="https://youtu.be/cMjycqzku3U" target="_blank" rel="noopener noreferrer">
               <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img2.png" alt="Live Scanning Demo">
+                <img src="https://i.ytimg.com/vi/cMjycqzku3U/maxresdefault.jpg" alt="How to Set Up EPIC Long Range Terrestrial Laser Scanner T1000 | Complete Installation Guide">
                 <div class="hptls-action-play">
                   <i class="fa fa-play"></i>
                 </div>
               </div>
               <div class="hptls-action-content">
-                <h4>Live Scanning Demo</h4>
-                <p>See T150 in real environments</p>
+                <h4>How to Set Up EPIC Long Range Terrestrial Laser Scanner T1000 | Complete Installation Guide</h4>
               </div>
-            </div>
-            
-            <!-- Card 3 -->
-            <div class="hptls-action-item">
-              <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img3.png" alt="HDR Imaging in Action">
-                <div class="hptls-action-play">
-                  <i class="fa fa-play"></i>
-                </div>
-              </div>
-              <div class="hptls-action-content">
-                <h4>HDR Imaging in Action</h4>
-                <p>See T150 in real environments</p>
-              </div>
-            </div>
-            
-            <!-- Card 4 -->
-            <div class="hptls-action-item">
-              <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img4.png" alt="Long Range Performance">
-                <div class="hptls-action-play">
-                  <i class="fa fa-play"></i>
-                </div>
-              </div>
-              <div class="hptls-action-content">
-                <h4>Long Range Performance</h4>
-                <p>Accuracy at extended distances</p>
-              </div>
-            </div>
-            
-            <!-- Card 5 (Duplicated for looping) -->
-            <div class="hptls-action-item">
-              <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img1.png" alt="EPiC T150 - Overview">
-                <div class="hptls-action-play">
-                  <i class="fa fa-play"></i>
-                </div>
-              </div>
-              <div class="hptls-action-content">
-                <h4>EPiC T150 - Overview</h4>
-                <p>Introduction & key highlights</p>
-              </div>
-            </div>
-            
-            <!-- Card 6 -->
-            <div class="hptls-action-item">
-              <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img2.png" alt="Live Scanning Demo">
-                <div class="hptls-action-play">
-                  <i class="fa fa-play"></i>
-                </div>
-              </div>
-              <div class="hptls-action-content">
-                <h4>Live Scanning Demo</h4>
-                <p>See T150 in real environments</p>
-              </div>
-            </div>
-            
-            <!-- Card 7 -->
-            <div class="hptls-action-item">
-              <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img3.png" alt="HDR Imaging in Action">
-                <div class="hptls-action-play">
-                  <i class="fa fa-play"></i>
-                </div>
-              </div>
-              <div class="hptls-action-content">
-                <h4>HDR Imaging in Action</h4>
-                <p>See T150 in real environments</p>
-              </div>
-            </div>
-            
-            <!-- Card 8 -->
-            <div class="hptls-action-item">
-              <div class="hptls-action-img-box">
-                <img src="images/high-precision-terrestrial-laser-scanner/epic-img4.png" alt="Long Range Performance">
-                <div class="hptls-action-play">
-                  <i class="fa fa-play"></i>
-                </div>
-              </div>
-              <div class="hptls-action-content">
-                <h4>Long Range Performance</h4>
-                <p>Accuracy at extended distances</p>
-              </div>
-            </div>
+            </a>
           </div>
         </div>
       </section>
@@ -1463,27 +1377,6 @@
 
   <script>
     $(document).ready(function() {
-      // HPTLS Action Carousel
-      if ($('.hptls-action-carousel').length) {
-        $('.hptls-action-carousel').owlCarousel({
-          loop: true,
-          margin: 30,
-          nav: false,
-          dots: true,
-          dotsEach: true,
-          slideBy: 1,
-          autoplay: true,
-          autoplayTimeout: 4000,
-          autoplayHoverPause: true,
-          responsive: {
-            0: { items: 1 },
-            768: { items: 2 },
-            992: { items: 3 },
-            1200: { items: 4 }
-          }
-        });
-      }
-
       /* Key Features Vertical Carousel & Slide Switcher */
       if ($('.hptls-kf-timeline').length) {
         var $kfTimeline = $('.hptls-kf-timeline');
